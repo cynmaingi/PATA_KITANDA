@@ -1,0 +1,9 @@
+{
+  "hospital": "ABCD",
+  "county": "NAROK",
+  "bed_type": "Maternity",
+  "available_beds": 5,
+  "sha_status": "Verified",
+  "last_updated": "2025-09-01T20:00:00Z",
+  "contact": "0712345678"
+}
